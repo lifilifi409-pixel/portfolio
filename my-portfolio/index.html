@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Лифи</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blur"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">Лифи</div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content glass">
+            <h1>Привет, я <span class="highlight">Лифи</span></h1>
+            <p>Системный программист, специализирующийся на <span class="typing-text"></span></p>
+            <a href="#projects" class="cta-button">Мои работы</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <div class="about-card glass">
+                    <div class="photo-container">
+                        <img src="assets/my-photo.jpg" alt="Лифи" class="profile-photo">
+                    </div>
+                    <div class="about-text">
+                        <div class="about-item">
+                            <i class="fas fa-rocket"></i>
+                            <div class="about-item-text">
+                                <p class="lead">Я увлеченный разработчик с глубоким интересом к сложным и эффективным системам.</p>
+                            </div>
+                        </div>
+                        <div class="about-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <div class="about-item-text">
+                                <p>Мой путь в программировании — это постоянное стремление к решению нетривиальных задач и поиску элегантных решений для сложных проблем.</p>
+                            </div>
+                        </div>
+                        <div class="about-item">
+                            <i class="fas fa-cogs"></i>
+                            <div class="about-item-text">
+                                <p>Изучаю и применяю современные технологии для создания надежных, производительных и масштабируемых решений.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Мой Технический Арсенал</h2>
+            <div class="skills-grid">
+                <div class="skill-card glass">
+                    <i class="fab fa-rust"></i>
+                    <h3>Rust</h3>
+                    <p>Безопасность и производительность без сборщика мусора. Ownership, Borrowing, Lifetimes.</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fab fa-cuttlefish"></i>
+                    <h3>C++</h3>
+                    <p>Высокопроизводительные системы, игры, низкоуровневая оптимизация. STL, шаблоны, многопоточность.</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fas fa-code"></i>
+                    <h3>Haskell</h3>
+                    <p>Чистая функциональная парадигма. Монады, ленивые вычисления, продвинутая система типов.</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fab fa-gofore"></i>
+                    <h3>Go</h3>
+                    <p>Простота, эффективность и встроенная поддержка многопоточности (горутины).</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript/Node.js</h3>
+                    <p>Асинхронное программирование, полный стек разработки (React, Vue, Express).</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Data Science, ML, AI, автоматизация и бэкенд-разработка (Django, FastAPI).</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fas fa-database"></i>
+                    <h3>SQL</h3>
+                    <p>Сложные запросы, оптимизация, проектирование баз данных (PostgreSQL, MySQL).</p>
+                </div>
+                <div class="skill-card glass">
+                    <i class="fab fa-linux"></i>
+                    <h3>Bash/Shell</h3>
+                    <p>Автоматизация развертывания, системное администрирование, скриптингинг.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Мои Проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card glass">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff6b6b, #ee5a24);">
+                        🔥 Rust WebSocket
+                    </div>
+                    <div class="project-info">
+                        <h3>Высокопроизводительный WebSocket сервер</h3>
+                        <p>Асинхронный сервер на Rust с обработкой 10k+ одновременных подключений. Использование Tokio и собственной реализации протокола.</p>
+                        <div class="project-tech">Rust | Tokio | WebSockets | Async</div>
+                        <a href="https://github.com/lifi52/rust-websocket-server" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> Посмотреть код
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-image" style="background: linear-gradient(135deg, #74b9ff, #0984e3);">
+                        🧠 Компилятор Haskell
+                    </div>
+                    <div class="project-info">
+                        <h3>Компилятор подмножества Haskell</h3>
+                        <p>Компилятор функционального языка с поддержкой ленивых вычислений и pattern matching. Целевая платформа - LLVM IR.</p>
+                        <div class="project-tech">C++ | LLVM | Haskell | Compiler Design</div>
+                        <a href="https://github.com/lifi52/haskell-compiler" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> Посмотреть код
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-image" style="background: linear-gradient(135deg, #55efc4, #00b894);">
+                        ⚡ Go Микросервисы
+                    </div>
+                    <div class="project-info">
+                        <h3>Распределенная система микросервисов</h3>
+                        <p>Система из 5+ взаимосвязанных микросервисов с gRPC, кешированием Redis и балансировкой нагрузки.</p>
+                        <div class="project-tech">Go | gRPC | Docker | Redis | Kubernetes</div>
+                        <a href="https://github.com/lifi52/go-microservices" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> Посмотреть код
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a29bfe, #6c5ce7);">
+                        🐍 AI Ассистент
+                    </div>
+                    <div class="project-info">
+                        <h3>AI ассистент для разработки</h3>
+                        <p>Интеллектуальный помощник на Python с использованием ML для анализа кода и автоматизации рутинных задач.</p>
+                        <div class="project-tech">Python | TensorFlow | FastAPI | Docker</div>
+                        <a href="https://github.com/lifi52/ai-code-assistant" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> Посмотреть код
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Свяжись со мной</h2>
+            <div class="contact-content glass">
+                <p>Всегда открыт для интересных предложений и сложных задач.</p>
+                <div class="contact-links">
+                    <a href="mailto:santizmirtzahanov@gmail.com">
+                        <i class="fas fa-envelope"></i> santizmirtzahanov@gmail.com
+                    </a>
+                    <a href="https://github.com/lifi52" target="_blank">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://t.me/lifi52" target="_blank">
+                        <i class="fab fa-telegram"></i> Telegram
+                    </a>
+                    <a href="https://linkedin.com/in/lifi52" target="_blank">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
